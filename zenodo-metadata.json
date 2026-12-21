@@ -1,11 +1,11 @@
 {
   "title": "Throughput and coding correctness of speculative local LLM inference on consumer hardware",
   "version": "1.0",
-  "resource_type_proposed": "Publication / Preprint",
   "creators": [
     {
       "name": "Moroianu, Adrian",
-      "affiliation": "Independent Researcher"
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0008-4389-4581"
     }
   ],
   "description": "Independent paired local LLM research on a consumer RTX 4070 Ti SUPER: a 4K throughput benchmark and a separate 8K functional coding benchmark. Includes the report, eight figures, aggregate figure data, renderer and provenance. Not peer reviewed. The studies do not establish quality equivalence or task-matched coding acceleration.",
@@ -19,11 +19,14 @@
     "reproducibility"
   ],
   "language": "eng",
-  "licenses_proposed": {
+  "doi": "10.5281/zenodo.25476428",
+  "publication_status": "published",
+  "note": "Metadata mirror of the published Zenodo record as shown in the owner-provided publication page. The deposited archive remains unchanged.",
+  "resource_type": "Publication / Preprint",
+  "licenses": {
     "manuscript_and_figures": "CC-BY-4.0",
     "original_rendering_code": "MIT"
   },
-  "doi": null,
-  "publication_status": "pending_owner_approval",
-  "note": "Deposit preparation metadata, not a direct API upload payload. Publication date and DOI are to be supplied by Zenodo when appropriate."
+  "concept_doi": "10.5281/zenodo.25476427",
+  "publication_date": "2026-12-21"
 }
