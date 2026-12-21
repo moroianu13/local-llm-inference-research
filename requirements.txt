@@ -1,0 +1,4 @@
+matplotlib==3.10.8
+numpy==2.3.5
+mistune==3.2.1
+weasyprint==68.0

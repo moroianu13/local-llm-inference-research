@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the research report if you use these results."
+title: "Throughput and coding correctness of speculative local LLM inference on consumer hardware"
+type: dataset
+version: "1.0"
+authors:
+  - family-names: Moroianu
+    given-names: Adrian
+    affiliation: Independent Researcher
+preferred-citation:
+  type: report
+  title: "Throughput and coding correctness of speculative local LLM inference on consumer hardware"
+  authors:
+    - family-names: Moroianu
+      given-names: Adrian
+      affiliation: Independent Researcher
+  year: 2026
+  version: "1.0"
