@@ -3,10 +3,13 @@ message: "Please cite the research report if you use these results."
 title: "Throughput and coding correctness of speculative local LLM inference on consumer hardware"
 type: dataset
 version: "1.0"
+doi: "10.5281/zenodo.25476428"
+repository-code: "https://github.com/moroianu13/local-llm-inference-research"
 authors:
   - family-names: Moroianu
     given-names: Adrian
     affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0008-4389-4581"
 preferred-citation:
   type: report
   title: "Throughput and coding correctness of speculative local LLM inference on consumer hardware"
@@ -14,5 +17,10 @@ preferred-citation:
     - family-names: Moroianu
       given-names: Adrian
       affiliation: Independent Researcher
+      orcid: "https://orcid.org/0009-0008-4389-4581"
   year: 2026
   version: "1.0"
+  doi: "10.5281/zenodo.25476428"
+  institution:
+    name: Zenodo
+  url: "https://doi.org/10.5281/zenodo.25476428"
